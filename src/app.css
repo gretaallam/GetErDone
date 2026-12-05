@@ -1,0 +1,18 @@
+.sigmar-one-regular {
+  font-family: "Sigmar One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+body {
+    margin: 0 auto;
+    padding: 5vw;
+    max-width: 800px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+    font-family: "Sigmar One", sans-serif;
+    font-size: 3em;
+}
