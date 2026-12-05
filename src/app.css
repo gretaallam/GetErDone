@@ -1,18 +1,213 @@
-.sigmar-one-regular {
-  font-family: "Sigmar One", sans-serif;
-  font-weight: 400;
-  font-style: normal;
+body {
+    min-height: 100vh;
+    padding: 3em;
+    margin: 0;
+    background-color: #e8ddc8;
+    color: #463525;
+    font-family: 'Roboto Slab', serif;
 }
 
-
-body {
+.todo-card {
+    width: 100%;
+    max-width: 30em;
     margin: 0 auto;
-    padding: 5vw;
-    max-width: 800px;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f0df;
+    padding: 3em;
+    border: 0.25em solid #76543b;
+    outline: 0.4em double #76543b;
+    outline-offset: 0.4em;
+    border-radius: 1em;
+}
+
+header {
+    margin-bottom: 2.5em;
+}
+
+.eyebrow {
+    font-size: 0.7em;
+    font-weight: 700;
+    letter-spacing: 0.25em;
+    color: #9a6340;
+    margin-bottom: 1.2em;
+}
+
+.title-container {
+    display: flex;
+}
+
+.horse {
+    width: 20%;
+    height: auto;
+    object-fit: contain;
+    padding-left: 3em;
 }
 
 h1 {
-    font-family: "Sigmar One", sans-serif;
+    font-family: 'Rye', serif;
     font-size: 3em;
+    line-height: 1.2;
+    color: #70462e;
+    margin: 0;
+    text-shadow: 0.04em 0.04em #cbac89;
+}
+
+.subtitle {
+    font-size: 0.9em;
+    color: #89745d;
+    font-style: italic;
+    margin-top: 0.8em;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8em;
+    margin-bottom: 2.5em;
+}
+
+#todo-item {
+    width: 93%;
+    padding: 1em;
+    border: 0.2em solid #c6ad8d;
+    border-radius: 0.2em;
+    background-color: #fffcf7;
+    color: #463525;
+    font-family: 'Roboto Slab', serif;
+    font-size: 0.9em;
+    outline: none;
+}
+
+#todo-item::placeholder {
+    color: #b4a38b;
+    font-style: italic;
+}
+
+button {
+    font-family: 'Roboto Slab', serif;
+    cursor: pointer;
+    padding: 0.9em;
+    border: none;
+    border-radius: 0.2em;
+    background-color: #79543a;
+    color: #fffcf7;
+    font-size: 0.9em;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.add-button:hover {
+    background-color: #5c3d2b;
+    transform: translateY(-0.1em);
+}
+
+.todo-list h2 {
+    font-family: 'Rye', serif;
+    font-size: 1.4em;
+    font-weight: 400;
+    color: #70462e;
+    border-bottom: 0.1em solid #d8c5a8;
+    padding-bottom: 0.7em;
+}
+
+ul {
+    font-size: 1.2em;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.9em 0.3em;
+    border-bottom: 0.08em dashed #d4c2a7;
+}
+
+.task {
+    display: flex;
+    gap: 0.9em;
+    font-size: 0.95em;
+    cursor: pointer;
+}
+
+.task input {
+    accent-color: #8b7650;
+    width: 1.2em;
+    height: 1.2em;
+    cursor: pointer;
+}
+
+.done {
+    color: #a18d77;
+    text-decoration: line-through;
+    text-decoration-color: #7b5c54;
+}
+
+.remove-button {
+    border: none;
+    background: transparent;
+    color: #b17b62;
+    font-size: 1.4em;
+    padding: 0.1em;
+    transition: color 0.2s;
+}
+
+.remove-button:hover {
+    color: #8c302c;
+}
+
+.empty {
+    font-size: 1em;
+    font-style: italic;
+    color: #a18d77;
+    padding: 1.5em 0;
+}
+
+@media (max-width: 676px) {
+    body {
+        padding: 2em 1.2em;
+    }
+
+    .todo-card {
+        padding: 2em 2em;
+    }
+
+    h1 {
+        font-size: 2.2em;
+    }
+
+    .eyebrow {
+        font-size: 0.6em;
+    }
+    #todo-item {
+        width: auto;
+    }
+}
+@media (max-width: 580px) {
+    .todo-card {
+        padding: 2em 1.3em;
+        width: 75%;
+    }
+}
+@media (max-width: 506px) {
+    .todo-card {
+        width: 70%;
+    }
+    ul {
+        font-size: .9em;
+    }
+    h1 {
+        font-size: 1.5em;
+    }
+    .horse {
+        padding: 0;
+    }
+    .eyebrow {
+        font-size: 0.4em;
+    }
+    .todo-list {
+        font-size: 0.8em;
+    }
 }
